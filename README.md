@@ -1,4 +1,4 @@
-# 👩🏻‍💻 Thiago Waquim 
+# 👨🏻‍💻 Thiago Waquim 
 
 **`Desenvolvedor FullStack`**
 
@@ -6,12 +6,13 @@
 
 ## 🚀 Sobre mim
 
-👋 Me chamo **Thiago Waquim**, tenho 20 anos e sou natural do Maranhão.  
-🎓 Atualmente curso **Análise e Desenvolvimento de Sistemas** na Estácio – Polo Diamante (São Luís).  
-💻 Estudo programação há cerca de 2 anos, com foco atual em **PHP e Backend**.  
-🌐 Também possuo experiência com **HTML, CSS e JavaScript**.  
-📚 Atualmente aprofundando em **Composer, arquitetura backend e boas práticas**.  
-🎯 Busco uma oportunidade de **estágio em desenvolvimento** para evoluir profissionalmente.
+- 👋 Me chamo **Thiago Waquim**, tenho 21 anos e sou natural do Maranhão.
+- 🎓 Curso **Análise e Desenvolvimento de Sistemas** na Estácio – Polo Diamante (São Luís).
+- 💻 Sou desenvolvedor focado em **arquitetura de sistemas e soluções para negócios reais**.
+- 🧪 Atualmente em estágio, atuando como **QA** e cuidando de testes, automações e manutenção de **sistemas internos**.
+- 🛠️ Crio **sistemas e projetos pessoais**, como o **Navalha**, um sistema para barbearias, e trabalho com **automações e sistemas de conteúdo** para negócios reais.
+- 📚 Me aprofundando em **arquitetura backend, boas práticas, automações e n8n**.
+- 🎯 Meu objetivo é evoluir como desenvolvedor construindo produtos reais, não só estudando teoria.
 
 ---
 
@@ -53,10 +54,10 @@
 
 <p align="left">
   <img height="170" 
-       src="https://github-readme-stats-m18a.vercel.app/api?username=Tw057&show_icons=true&theme=tokyonight&count_private=true" />
+       src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Tw057&theme=tokyonight" />
 
   <img height="170" 
-       src="https://github-readme-stats-m18a.vercel.app/api/top-langs/?username=Tw057&layout=compact&theme=tokyonight" />
+       src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Tw057&theme=tokyonight" />
 </p>
 
 ---
