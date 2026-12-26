@@ -53,8 +53,8 @@
 ## 📊 Estatísticas
 
 <p align="center">
-  <img height="200" src="https://github-readme-stats-fast.vercel.app/api?username=Tw057&show_icons=true&theme=tokyonight" />
-  <img height="200" src="https://github-readme-stats-fast.vercel.app/api/top-langs?username=Tw057&layout=compact&theme=tokyonight" />
+  <img width="455" height="190" align="top" src="https://github-readme-stats-fast.vercel.app/api?username=Tw057&show_icons=true&theme=tokyonight" />&nbsp;&nbsp;
+  <img width="347" height="190" align="top" src="https://github-readme-stats-fast.vercel.app/api/top-langs?username=Tw057&layout=compact&theme=tokyonight" />
 </p>
 
 ---
@@ -73,4 +73,4 @@
   <img src="https://raw.githubusercontent.com/Tw057/Tw057/output/github-contribution-grid-snake.svg" alt="snake gif"/>
 </p>
 
-⭐ Sempre evoluindo. Sempre aprendendo. Sempre construindo.
+Código é ferramenta. Solução é o objetivo.
