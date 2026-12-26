@@ -9,7 +9,7 @@
 - 👋 Me chamo **Thiago Waquim**, tenho 21 anos e sou natural do Maranhão.
 - 🎓 Curso **Análise e Desenvolvimento de Sistemas** na Estácio – Polo Diamante (São Luís).
 - 💻 Sou desenvolvedor focado em **arquitetura de sistemas e soluções para negócios reais**.
-- 🧪 Atualmente em estágio, atuando como **QA** e cuidando de testes, automações e manutenção de **sistemas internos**.
+- 🧪 Atualmente em estágio e fazendo frelancers, atuando como **QA** e cuidando de testes, automações e manutenção de **sistemas internos**.
 - 🛠️ Crio **sistemas e projetos pessoais**, como o **Navalha**, um sistema para barbearias, e trabalho com **automações e sistemas de conteúdo** para negócios reais.
 - 📚 Me aprofundando em **arquitetura backend, boas práticas, automações e n8n**.
 - 🎯 Meu objetivo é evoluir como desenvolvedor construindo produtos reais, não só estudando teoria.
