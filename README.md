@@ -52,12 +52,9 @@
 
 ## 📊 Estatísticas
 
-<p align="left">
-  <img height="170" 
-       src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Tw057&theme=tokyonight" />
-
-  <img height="170" 
-       src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Tw057&theme=tokyonight" />
+<p align="center">
+  <img height="200" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Tw057&theme=tokyonight" />
+  <img height="200" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Tw057&theme=tokyonight" />
 </p>
 
 ---
